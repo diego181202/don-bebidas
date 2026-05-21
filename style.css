@@ -106,13 +106,13 @@ body > header > a{
 }
 
 #inicio figure{
-  width: 35%;
+  width: 48%;
   max-width: 320px;
 }
 
 #inicio img{
   width: 100%;
-  border-radius: 30px;
+  border-radius: 420px;
 }
 
 #delivery{
@@ -282,6 +282,10 @@ footer{
     width: 80%;
     display: flex;
     justify-content: center;
+  }
+
+  #inicio img{
+    max-width: 300px;
   }
 
   #delivery,
